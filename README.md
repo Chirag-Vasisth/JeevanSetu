@@ -3,17 +3,19 @@
 JEEVANsetu is a city-wide healthcare intelligence and predictive load-balancing platform designed to handle OPD queues, emergency admissions, hospital bed availability, and resource inventory during both normal operations and crisis scenarios (e.g., pandemics, mass casualties).
 
 ## Key Features Built
-- **City Command Center**: Real-time city-wide hospital stress maps, load imbalance index, and surge simulation engine.
+- **Live Intelligence Command Center**: A high-tech real-time dashboard for City Admins with **5-second polling**, featuring city-wide hospital stress maps, load imbalance index, and emergency resource tracking.
+- **Real-Time Landing Page**: Dynamic entry page with **10-second auto-stats** (total beds, emergency load) synchronized with the backend.
+- **Premium Glassmorphism UI**: A high-fidelity, futuristic dark theme utilizing glass effects, mesh gradients, and micro-animations for an impactful user experience.
 - **Smart Admission Engine**: AI-assisted triage that allocates patients to wards based on severity and real-time bed availability.
 - **Adaptive OPD Queue**: Prioritizes waiting patients using a clinical severity score + wait time algorithm.
 - **Inventory Intelligence**: Tracks critical resources (oxygen, ICU beds, consumables) with predictive burn-rate and depletion warnings.
 - **Crisis Mode Engine**: Automated trigger protocols that activate when city-wide thresholds (like 95% ICU capacity) are breached.
-- **Role-Based Auth & Dashboards**: Dedicated interfaces for City Admins, Hospital Admins, Department Managers, and OPD Registration desks.
+- **Hospital Resource Seeding**: Integrated with real-world hospital telemetry data for AIIMS, Safdarjung, Max, Apollo, and other major centers.
 
 ## Tech Stack
 - **Frontend**: React, Vite, Tailwind CSS, Recharts, Lucide Icons, React Router.
 - **Backend**: Node.js, Express.js (ES Modules), REST APIs.
-- **Database**: Firebase / Firestore Ready (Scaffolded in config).
+- **Database**: MongoDB (Atlas/Local) for real-time telemetry and resource persistence.
 
 ## How to Run the Project Locally
 
@@ -24,6 +26,7 @@ Open a terminal in the root directory and navigate to the backend:
 ```bash
 cd backend
 npm install
+node seed.js  # Optional: Seed real hospital data
 npm start
 ```
 The backend API will run on `http://localhost:5000`.
