@@ -119,11 +119,11 @@ export const HospitalInventory = () => {
                     <td><span className={`badge ${cfg.badge}`}>{item.status}</span></td>
                     <td style={{ textAlign: 'right' }}>
                       {item.depletionDays < 4 ? (
-                        <button onClick={() => alert(`📦 Auto-Order placed!\n\n${item.item}\nVendor: HealthCorp XYZ\nExpected: Tomorrow 10 AM`)} className="btn-primary" style={{ padding: '6px 14px', fontSize: '0.78rem' }}>
+                        <button onClick={() => alert(`📦 Auto-Order placed!\n\n${item.item}\nVendor: HealthCorp XYZ\nExpected: Tomorrow 10 AM`)} className="btn-primary" style={{ padding: '8px 16px', fontSize: '0.78rem' }}>
                           Auto-Order
                         </button>
                       ) : (
-                        <button onClick={() => alert(`Stock Details: ${item.item}\nStatus: ${item.status}\nStock: ${item.stock} Units`)} style={{ background: 'none', border: 'none', color: '#00a896', fontSize: '0.82rem', fontWeight: 600, cursor: 'pointer', textDecoration: 'underline', textDecorationColor: 'transparent' }}>
+                        <button onClick={() => alert(`Stock Details: ${item.item}\nStatus: ${item.status}\nStock: ${item.stock} Units`)} className="btn-ghost" style={{ padding: '8px 16px', fontSize: '0.78rem' }}>
                           Details
                         </button>
                       )}
